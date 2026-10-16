@@ -1,5 +1,3 @@
-# LoLauncher
-
 ![LoLauncher Logo](https://txxicu.github.io/LoLauncher/images/logo.png)
 
 **LoLauncher** — быстрый, лёгкий и кастомизируемый лаунчер для Minecraft, сделанный с упором на удобство. Бесплатный, работает только на **Windows**.
