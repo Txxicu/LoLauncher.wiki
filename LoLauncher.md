@@ -188,16 +188,6 @@ LoLauncher **автоматически определяет и устанавл
 
 ---
 
-## Команда проекта
-
-| Роль | Участник |
-|---|---|
-| Ведущий разработчик | [Txxicu](https://github.com/Txxicu) |
-| Бета-тестер | m1sanya |
-| Бета-тестер | vni1ik |
-
-### Спонсоры
-- Romanych
 
 Поддержать проект: [DonationAlerts](https://www.donationalerts.com/r/txxicuofficial)
 
